@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Repurposely AI
 
 **Create once. Be everywhere.**
@@ -217,3 +218,7 @@ For issues, questions, or contributions, please check the documentation or conta
 ---
 
 Built with ❤️ for creators and digital agencies who deserve better tools.
+=======
+# repurposely-ai
+AI SaaS for converting content into platform-ready posts
+>>>>>>> 3104a464266684806424b78e83731f96381924f3

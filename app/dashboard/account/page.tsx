@@ -254,7 +254,7 @@ export default function AccountPage() {
                   </span>
                 </div>
               </div>
-              {subscription?.currentPeriodEnd && subscription?.plan !== "free" && (
+              {subscription?.currentPeriodEnd && (
                 <div>
                   <div className="text-sm text-slate-600 mb-1">
                     Next Billing Date
